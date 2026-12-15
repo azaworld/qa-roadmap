@@ -1,16 +1,16 @@
 # Auto-updated by .github/workflows/update-tool-versions.yml — do not edit by hand.
 # Latest releases of the tracked open-source AI-QA tools.
-updated: "2026-12-07"
+updated: "2026-12-15"
 tools:
   playwright:
     repo: "microsoft/playwright"
-    version: "v1.65.2"
+    version: "v1.66.0"
   playwright-mcp:
     repo: "microsoft/playwright-mcp"
-    version: "v0.0.86"
+    version: "v0.0.87"
   promptfoo:
     repo: "promptfoo/promptfoo"
-    version: "0.127.0"
+    version: "0.128.0"
   deepeval:
     repo: "confident-ai/deepeval"
     version: "python-v4.2.4"
@@ -19,10 +19,10 @@ tools:
     version: "v0.4.4"
   langfuse:
     repo: "langfuse/langfuse"
-    version: "v4.94.0"
+    version: "v4.98.0"
   phoenix:
     repo: "Arize-ai/phoenix"
-    version: "arize-phoenix-v22.1.0"
+    version: "arize-phoenix-evals-v5.0.0"
   openai-evals:
     repo: "openai/evals"
     version: "v0.1.1"
